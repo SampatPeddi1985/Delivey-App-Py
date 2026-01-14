@@ -1,0 +1,83 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  margin: 0;
+}
+
+header {
+  background: #e23744;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+input {
+  padding: 12px;
+  width: 60%;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+}
+
+#restaurant-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 25px;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+  margin: 0 0 5px 0;
+}
+
+.card p {
+  margin: 4px 0;
+  color: #555;
+}
+
+.card p.offer {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+button {
+  background: #e23744;
+  border: none;
+  padding: 10px 14px;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #cc1f36;
+}
+
+#cart {
+  padding: 0 25px;
+}
+
+#cart li {
+  list-style: none;
+  padding: 6px 0;
+}
+

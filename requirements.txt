@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+python-jose
+passlib[bcrypt]
+motor
+pymongo
+fastapi
+uvicorn[standard]
+jinja2
+motor
+pydantic
+python-multipart
+
