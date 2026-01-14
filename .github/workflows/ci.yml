@@ -21,6 +21,6 @@ jobs:
     - name: Build and push Docker image
       uses: docker/build-push-action@v5
       with:
+        context: .
         push: true
-        tags: ${{ secrets.DOCKER_USERNAME }}/python-docker-app:latest
-
+        tags: ${{ secrets.DOCKER_USERNAME }}/delivey-app-py:latest
