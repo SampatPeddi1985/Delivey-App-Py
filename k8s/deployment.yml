@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: delivey-app
+spec:
+  replicas: 5
+  selector:
+    matchLabels:
+      app: delivey-app
+  template:
+    metadata:
+      labels:
+        app: delivey-app
+    spec:
+      containers:
+      - name: delivey-app
+        image: sampatpeddi8586/delivey-app-py:latest
+        ports:
+        - containerPort: 9000
+
